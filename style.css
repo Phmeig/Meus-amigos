@@ -3,7 +3,6 @@ body{
     font-size: 20px;
 }
 li{
-    font-size: 20px;
     font-family: Arial, Helvetica, sans-serif;
     margin: 5px;
 }
@@ -24,7 +23,37 @@ p{
 
 }
 img{
+    border: 2px solid red;
     border-radius: 20px;
     width: 300px;
     height: 250px;
+}
+#caio{  
+    color: red;
+
+}
+
+#lu{
+    color: purple;
+}
+
+#rafa{
+    color: green;
+}
+
+#vini{
+    color: darkblue;
+}
+
+#ello{
+    color: blue;
+}
+
+#mimi{
+    color: darkred;
+
+}
+
+#lele{
+    color: royalblue;
 }
